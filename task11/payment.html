@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Thala 7</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="logo" href="index.html">Thala <span>7.</span></a><nav class="main-nav"><a href="index.html">Home</a><a href="product.html">Shop</a><a href="index.html#about">About</a><a href="product.html#gallery">Brands</a><a href="index.html#services">Services</a></nav><div class="header-actions"><a class="search-pill" href="product.html">⌕ <span>Search sneakers</span></a><a class="icon-link" href="cart.html">🛍 <small>1</small></a><a class="avatar" href="payment.html">S</a></div></header>
+  <main class="checkout-page">
+    <div class="checkout-shell">
+      <section class="checkout-form">
+        <div class="page-intro"><p class="eyebrow">ONE LAST STEP</p><h1>Secure <span>Checkout.</span></h1><p>Enter your details to complete your order.</p></div>
+        <form action="#" method="get">
+          <h2>Contact Details</h2>
+          <label for="email">Email ID</label><input id="email" type="email" placeholder="you@example.com" required>
+          <label for="name">Full Name</label><input id="name" type="text" placeholder="Your full name" required>
+          <label for="address">Delivery Address</label><input id="address" type="text" placeholder="House no., street, area" required>
+          <div class="two-fields"><div><label for="city">City</label><input id="city" type="text" placeholder="City" required></div><div><label for="zip">ZIP Code</label><input id="zip" type="text" placeholder="560001" required></div></div>
+          <h2 class="payment-heading">Payment Method</h2>
+          <div class="payment-methods">
+            <label class="method selected-method"><input type="radio" name="payment" checked><span>▣</span> Card</label>
+            <label class="method"><input type="radio" name="payment"><span>₿</span> Crypto</label>
+            <label class="method"><input type="radio" name="payment"><span>▤</span> Bank</label>
+            <label class="method"><input type="radio" name="payment"><span>⋯</span> UPI</label>
+          </div>
+          <label for="card">Card Number</label><input id="card" type="text" inputmode="numeric" placeholder="1234 5678 9012 3456">
+          <div class="two-fields"><div><label for="expiry">Expiry</label><input id="expiry" type="text" placeholder="MM / YY"></div><div><label for="cvv">CVV</label><input id="cvv" type="password" placeholder="•••"></div></div>
+          <div class="two-fields"><div><label for="country">Country</label><select id="country"><option>India</option><option>United States</option><option>United Kingdom</option></select></div><div><label for="postal">ZIP Code</label><input id="postal" type="text" placeholder="560001"></div></div>
+          <button class="btn btn-orange full-btn" type="submit">Pay Securely ₹1,334 →</button>
+          <p class="form-disclaimer">This is a front-end college project demo. No real payment will be processed.</p>
+        </form>
+      </section>
+      <aside class="checkout-summary">
+        <p class="eyebrow">YOUR ORDER</p><h2>Order Summary</h2>
+        <div class="checkout-product"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=300&q=80" alt="Red running sneaker"><div><strong>Seven By M.S. Dhoni</strong><small>Size 8 · Qty 1</small><b>₹1,334</b></div></div>
+        <div class="summary-line"><span>Subtotal</span><strong>₹1,334</strong></div><div class="summary-line"><span>Taxes</span><strong>Included</strong></div><div class="summary-line"><span>Discount</span><strong>₹0</strong></div><div class="summary-total"><span>Total</span><strong>₹1,334</strong></div>
+        <div class="checkout-trust">🔒 Secure checkout<br>✓ Easy returns<br>🚚 Free delivery</div>
+        <div class="payment-logos"><span>🔐 Secure</span><b>Razorpay</b><span>✓ Verified</span></div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><a class="logo" href="index.html">Thala <span>7.</span></a><p>Made for the ones who move differently.</p><small>© 2026 Thala 7 Sneaker Store</small></footer>
+</body>
+</html>
