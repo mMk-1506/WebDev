@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Records - Map &amp; Filter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Hi, Username</div>
+    <button type="button" class="login-btn">Login</button>
+  </header>
+
+  <main class="page">
+    <section class="search-panel" aria-label="Search students">
+      <div class="search-input-wrap">
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search Student"
+          autocomplete="off"
+        />
+      </div>
+      <button type="button" id="searchBtn" class="search-btn">Search</button>
+    </section>
+
+    <section id="cardsGrid" class="cards-grid" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
