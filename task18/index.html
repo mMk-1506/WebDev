@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOM &amp; Event Handling</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 id="greeting">Hello</h1>
+
+    <div class="controls">
+      <input
+        type="text"
+        id="nameInput"
+        placeholder="Enter your name"
+        aria-label="Enter your name"
+      />
+      <button type="button" id="greetBtn">Greet</button>
+    </div>
+
+    <section class="color-grid" aria-label="Color boxes">
+      <button type="button" class="color-box" data-color="red">red</button>
+      <button type="button" class="color-box" data-color="blue">blue</button>
+      <button type="button" class="color-box" data-color="green">green</button>
+      <button type="button" class="color-box" data-color="yellow">yellow</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

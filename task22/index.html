@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✦ Project — Write, plan, share.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="text-lg font-bold tracking-tight text-slate-900 flex items-center gap-1.5">
+        <span>✦</span>
+        <span>Project</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600" aria-label="Primary">
+        <a href="#product" class="hover:text-slate-900 transition-colors">Product</a>
+        <a href="#solutions" class="hover:text-slate-900 transition-colors">Solutions</a>
+        <a href="#resources" class="hover:text-slate-900 transition-colors">Resources</a>
+        <a href="#pricing" class="hover:text-slate-900 transition-colors">Pricing</a>
+        <a href="#login" class="font-semibold text-slate-900 hover:text-blue-600 transition-colors">Log in</a>
+        <a
+          href="#get-started"
+          class="bg-slate-900 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-slate-800 transition-colors"
+        >
+          Get AI free.
+        </a>
+      </nav>
+
+      <button
+        id="mobileMenuBtn"
+        type="button"
+        class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-slate-700 hover:bg-slate-100"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 py-4 space-y-3 text-sm font-medium text-slate-700">
+      <a href="#product" class="block hover:text-slate-900">Product</a>
+      <a href="#solutions" class="block hover:text-slate-900">Solutions</a>
+      <a href="#resources" class="block hover:text-slate-900">Resources</a>
+      <a href="#pricing" class="block hover:text-slate-900">Pricing</a>
+      <a href="#login" class="block font-semibold text-slate-900">Log in</a>
+      <a href="#get-started" class="inline-block bg-slate-900 text-white px-4 py-2 rounded-md">
+        Get AI free.
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section
+    id="product"
+    class="relative w-full bg-gradient-to-b from-orange-100/80 via-orange-50/40 to-white pt-14 pb-24 overflow-x-clip"
+  >
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-slate-950 leading-tight">
+        Write, plan, share.<br />
+        With AI at your side.
+      </h1>
+
+      <p class="mt-5 max-w-2xl mx-auto text-base sm:text-lg text-slate-600">
+        It is the connected workspace where better, faster work happens. Now with AI.
+      </p>
+
+      <!-- CTA Buttons positioned with relative & absolute utilities -->
+      <div class="relative mt-8 h-14 max-w-md mx-auto">
+        <div class="absolute inset-0 flex items-center justify-center gap-3">
+          <a
+            id="get-started"
+            href="#solutions"
+            class="bg-slate-950 text-white px-5 py-3 rounded-md text-sm font-semibold shadow-sm hover:bg-slate-800 transition-colors"
+          >
+            Get AI free →
+          </a>
+          <a
+            href="#resources"
+            class="bg-blue-600 text-white px-5 py-3 rounded-md text-sm font-semibold shadow-sm hover:bg-blue-700 transition-colors"
+          >
+            Request a demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard Preview Section with relative parent + absolute centered image -->
+    <div id="solutions" class="relative max-w-6xl mx-auto px-6 mt-12">
+      <div class="relative w-full h-[360px] sm:h-[460px] md:h-[520px]">
+        <!-- Main Dashboard Image centered via absolute positioning -->
+        <img
+          src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80"
+          alt="Project workspace planning board and dashboard preview"
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 w-[88%] sm:w-[70%] md:w-[56%] max-w-3xl h-[240px] sm:h-[330px] md:h-[380px] object-cover rounded-xl shadow-2xl border border-slate-200 bg-white"
+        />
+
+        <!-- Floating Card 1: Tasks Card -->
+        <div
+          class="absolute top-10 sm:top-16 left-2 sm:left-6 z-20 bg-white rounded-xl shadow-lg border border-slate-100 px-4 py-3 flex items-center gap-3 max-w-[220px]"
+        >
+          <div class="w-9 h-9 rounded-lg bg-purple-100 flex items-center justify-center text-lg shrink-0">
+            📋
+          </div>
+          <div class="text-left">
+            <p class="text-xs font-bold text-slate-900">Tasks</p>
+            <p class="text-xs text-slate-500">12 tasks completed today</p>
+          </div>
+        </div>
+
+        <!-- Floating Card 2: Project Status Card -->
+        <div
+          class="absolute top-8 sm:top-14 right-2 sm:right-6 z-20 bg-white rounded-xl shadow-lg border border-slate-100 px-4 py-3 flex items-center gap-3"
+        >
+          <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center shrink-0">
+            ✓
+          </div>
+          <div class="text-left">
+            <p class="text-xs font-bold text-slate-900">Project Status</p>
+            <p class="text-xs font-semibold text-emerald-600">On Track</p>
+          </div>
+        </div>
+
+        <!-- Floating Card 3: Team Activity Card -->
+        <div
+          class="absolute bottom-4 sm:bottom-6 right-4 sm:right-16 z-30 bg-white rounded-xl shadow-xl border border-slate-100 px-4 py-3"
+        >
+          <p class="text-xs font-bold text-slate-900 mb-2 text-left">Team Activity</p>
+          <div class="flex items-center gap-2">
+            <div class="flex -space-x-2">
+              <img
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80"
+                alt="Team member 1"
+                class="w-7 h-7 rounded-full object-cover ring-2 ring-white"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&q=80"
+                alt="Team member 2"
+                class="w-7 h-7 rounded-full object-cover ring-2 ring-white"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80"
+                alt="Team member 3"
+                class="w-7 h-7 rounded-full object-cover ring-2 ring-white"
+              />
+            </div>
+            <span class="text-xs font-medium text-slate-600">+5 online</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anchor targets for clean navigation -->
+  <section id="resources" class="sr-only">Resources</section>
+  <section id="pricing" class="sr-only">Pricing</section>
+  <section id="login" class="sr-only">Log in</section>
+
+  <!-- Fixed Chat Widget -->
+  <button
+    id="chatWidgetBtn"
+    type="button"
+    aria-label="Open AI chat assistant"
+    class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-xl bg-slate-950 text-white shadow-xl flex items-center justify-center text-xl hover:bg-slate-800 transition-colors"
+  >
+    💬
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

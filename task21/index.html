@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OmniFood — Goodbye Junk Food, Hello Super Healthy Food</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Section 1: Header + Hero -->
+  <header class="hero" id="top">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="#top" class="logo-link" aria-label="OmniFood Home">
+          <img src="assets/logo-omnifood.png" alt="OmniFood Logo" class="logo-img" />
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle Menu" />
+        <label for="nav-toggle" class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="#how-it-works">FOOD DELIVERY</a></li>
+          <li><a href="#how-it-works">HOW IT WORKS</a></li>
+          <li><a href="#cities">OUR CITIES</a></li>
+          <li><a href="#pricing">SIGN-UP</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content">
+        <h1>
+          GOODBYE JUNK FOOD.<br />
+          HELLO SUPER HEALTHY FOOD.
+        </h1>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">I’m Hungry</a>
+          <a href="#how-it-works" class="btn btn-ghost">Show me more</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 2: How It Works -->
+    <section class="section section-light" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">HOW IT WORKS — SIMPLE AS 1, 2, 3</h2>
+
+        <div class="steps-layout">
+          <div class="steps-media">
+            <img src="assets/iphone-app.png" alt="OmniFood mobile app mockup" class="phone-mockup" />
+          </div>
+
+          <div class="steps-content">
+            <ol class="steps-list">
+              <li class="step-item">
+                <span class="step-number">1</span>
+                <p>Choose plan that fits best for your need and sign-up today</p>
+              </li>
+              <li class="step-item">
+                <span class="step-number">2</span>
+                <p>Pay for the plan and download the app</p>
+              </li>
+              <li class="step-item">
+                <span class="step-number">3</span>
+                <p>You are done start ordering!!</p>
+              </li>
+            </ol>
+
+            <div class="store-badges">
+              <a href="#pricing" class="store-badge" aria-label="Get it on Google Play">
+                <img src="assets/google-play.png" alt="Get it on Google Play" />
+              </a>
+              <a href="#pricing" class="store-badge" aria-label="Download on the App Store">
+                <img src="assets/app-store.png" alt="Download on the App Store" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Cities -->
+    <section class="section" id="cities">
+      <div class="container">
+        <h2 class="section-title">WE’RE CURRENTLY IN THESE CITIES</h2>
+
+        <div class="cities-grid">
+          <article class="city-card">
+            <img src="assets/city-lisbon.jpg" alt="Lisbon architecture" class="city-img" />
+            <h3 class="city-name">LISBON</h3>
+            <ul class="city-meta">
+              <li><span class="meta-icon">👤</span> 1600+ Happy Eaters</li>
+              <li><span class="meta-icon">★</span> 50+ Chefs</li>
+              <li><span class="meta-icon">𝕏</span> <a href="#cities">@omnifood_li</a></li>
+            </ul>
+          </article>
+
+          <article class="city-card">
+            <img src="assets/city-london.jpg" alt="London bridge" class="city-img" />
+            <h3 class="city-name">LONDON</h3>
+            <ul class="city-meta">
+              <li><span class="meta-icon">👤</span> 1600+ Happy Eaters</li>
+              <li><span class="meta-icon">★</span> 50+ Chefs</li>
+              <li><span class="meta-icon">𝕏</span> <a href="#cities">@omnifood_ld</a></li>
+            </ul>
+          </article>
+
+          <article class="city-card">
+            <img src="assets/city-berlin.jpg" alt="Berlin landmark" class="city-img" />
+            <h3 class="city-name">BERLIN</h3>
+            <ul class="city-meta">
+              <li><span class="meta-icon">👤</span> 1400+ Happy Eaters</li>
+              <li><span class="meta-icon">★</span> 70+ Chefs</li>
+              <li><span class="meta-icon">𝕏</span> <a href="#cities">@omnifood_br</a></li>
+            </ul>
+          </article>
+
+          <article class="city-card">
+            <img src="assets/city-san-francisco.jpg" alt="San Francisco bridge" class="city-img" />
+            <h3 class="city-name">SAN-FRANCISCO</h3>
+            <ul class="city-meta">
+              <li><span class="meta-icon">👤</span> 1800+ Happy Eaters</li>
+              <li><span class="meta-icon">★</span> 50+ Chefs</li>
+              <li><span class="meta-icon">𝕏</span> <a href="#cities">@omnifood_sf</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Testimonials -->
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials-overlay"></div>
+      <div class="container testimonials-inner">
+        <h2 class="section-title section-title-light">OUR CUSTOMER CAN’T LIVE WITHOUT US</h2>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              Omnifood is just awesome! I just launched a startup which leaves me with no time for
+              cooking, so Omnifood is a life-saver. Now that I got used to it, I couldn’t live
+              without my daily meals!
+            </p>
+            <footer class="testimonial-author">
+              <img src="assets/testimonials-bg.png" alt="Alberto Duncan" />
+              <cite>Alberto Duncan</cite>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              Inexpensive, healthy and great tasting meals, delivered right to my home. We have lots
+              of food delivery here in Lisbon, but no one comes even close to Omnifood. Me and my
+              family are so in love!
+            </p>
+            <footer class="testimonial-author">
+              <img src="assets/customer-2.png" alt="Joana Silva" />
+              <cite>Joana Silva</cite>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>
+              I was looking for a quick and easy food delivery service in San Francisco. I tried a
+              lot of them and ended up with Omnifood. Best food delivery service in the Bay Area.
+              Keep up the great work!
+            </p>
+            <footer class="testimonial-author">
+              <img src="assets/customer-3.png" alt="Milton Chapman" />
+              <cite>Milton Chapman</cite>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Pricing Plans -->
+    <section class="section section-light" id="pricing">
+      <div class="container">
+        <h2 class="section-title">START EATING HEALTHY TODAY</h2>
+
+        <div class="pricing-grid">
+          <article class="pricing-card featured">
+            <div class="pricing-head">
+              <h3>PREMIUM</h3>
+              <p class="price">$399 <span>/ month</span></p>
+              <p class="price-note">That’s only 13.30$ per meal</p>
+            </div>
+            <ul class="pricing-features">
+              <li><span class="check">✓</span> 1 meal every day</li>
+              <li><span class="check">✓</span> Order 24/7</li>
+              <li><span class="check">✓</span> Access to newest creations</li>
+              <li><span class="check">✓</span> Free delivery</li>
+            </ul>
+            <div class="pricing-cta">
+              <a href="#top" class="btn btn-primary">Sign up</a>
+            </div>
+          </article>
+
+          <article class="pricing-card">
+            <div class="pricing-head">
+              <h3>PRO</h3>
+              <p class="price">$199 <span>/ month</span></p>
+              <p class="price-note">That’s only 14.90$ per meal</p>
+            </div>
+            <ul class="pricing-features">
+              <li><span class="check">✓</span> 1 meal 10 days/month</li>
+              <li><span class="check">✓</span> Order 24/7</li>
+              <li><span class="check">✓</span> Access to newest creations</li>
+              <li><span class="check">✓</span> Free delivery</li>
+            </ul>
+            <div class="pricing-cta">
+              <a href="#top" class="btn btn-outline">Sign up</a>
+            </div>
+          </article>
+
+          <article class="pricing-card">
+            <div class="pricing-head">
+              <h3>STARTER</h3>
+              <p class="price">19$ <span>/ meal</span></p>
+              <p class="price-note">&nbsp;</p>
+            </div>
+            <ul class="pricing-features">
+              <li><span class="check">✓</span> 1 meal</li>
+              <li><span class="check">✓</span> Order from 8 am to 12 pm</li>
+              <li><span class="cross">✕</span> Access to newest creations</li>
+              <li><span class="check">✓</span> Free delivery</li>
+            </ul>
+            <div class="pricing-cta">
+              <a href="#top" class="btn btn-outline">Sign up</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 6: Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <ul class="footer-links">
+          <li><a href="#how-it-works">About us</a></li>
+          <li><a href="#testimonials">Blog</a></li>
+          <li><a href="#cities">Press</a></li>
+          <li><a href="#how-it-works">iOS App</a></li>
+          <li><a href="#how-it-works">Android App</a></li>
+        </ul>
+
+        <div class="footer-socials" aria-label="Social Links">
+          <a href="#top" aria-label="Facebook">f</a>
+          <a href="#top" aria-label="Twitter">𝕏</a>
+          <a href="#top" aria-label="Google Plus">G+</a>
+          <a href="#top" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+
+      <p class="footer-copy">Copyright © 2026 by Omnifood. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
