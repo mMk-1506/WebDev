@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home — Node.js Web Server</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="brand" href="/home">NodeServer</a>
+      <nav class="nav-links">
+        <a class="active" href="/home">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Welcome to the Node.js Web Server</h1>
+        <p>
+          This server is built using Node.js’s native <code>http</code> module,
+          asynchronous file reads (<code>fs/promises</code>), and modular routing.
+        </p>
+
+        <div class="grid">
+          <div class="tile">
+            <h2>/home</h2>
+            <p>Landing page served with HTTP 200.</p>
+          </div>
+          <div class="tile">
+            <h2>/about</h2>
+            <p>Architecture overview &amp; project details.</p>
+          </div>
+          <div class="tile">
+            <h2>/contact</h2>
+            <p>Reach out form and support details.</p>
+          </div>
+        </div>
+
+        <a class="btn" href="/about">Learn More</a>
+      </section>
+    </main>
+  </body>
+</html>

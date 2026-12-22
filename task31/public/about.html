@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Node.js Web Server</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="brand" href="/home">NodeServer</a>
+      <nav class="nav-links">
+        <a href="/home">Home</a>
+        <a class="active" href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>About This Server</h1>
+        <p>
+          Node.js handles concurrent client connections using an event-driven,
+          non-blocking I/O model backed by the Event Loop and libuv thread pool.
+        </p>
+        <ul>
+          <li>Zero external web frameworks required.</li>
+          <li>Explicit HTTP status codes (<code>200</code>, <code>302</code>, <code>404</code>, <code>405</code>, <code>500</code>).</li>
+          <li>Request logging with response status and duration.</li>
+        </ul>
+        <a class="btn" href="/contact">Contact Us</a>
+      </section>
+    </main>
+  </body>
+</html>
