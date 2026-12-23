@@ -1,0 +1,129 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.header h1 {
+  margin: 0 0 24px;
+  font-size: 2rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.workouts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.workout-card {
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.workout-title {
+  margin: 0 0 8px;
+  color: #1aac83;
+  font-size: 1.15rem;
+}
+
+.workout-meta {
+  margin: 2px 0;
+  font-size: 0.92rem;
+}
+
+.workout-time {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+.delete-btn {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.workout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.workout-form h2 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+.workout-form label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.workout-form input {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #ffffff;
+  font-size: 0.95rem;
+}
+
+.workout-form input.input-error {
+  border-color: #e7195a;
+}
+
+.workout-form button {
+  margin-top: 6px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 4px;
+  background: #1aac83;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.form-error,
+.list-error {
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #e7195a;
+  background: #ffefef;
+  color: #e7195a;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
